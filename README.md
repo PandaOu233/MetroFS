@@ -83,4 +83,6 @@ python tools/build_offline.py --esbuild "$esbuild" --audio ./audio
 
 本项目由 **PandaOu** 制作，是个人爱好者作品，与佛山市地铁集团有限公司及其他轨道交通运营单位无关联。站点信息、行驶时间和场景均用于模拟体验，实际出行请以官方发布的信息为准。
 
-原创代码采用 [MIT 许可证](./LICENSE)。Three.js r170 遵循其[原始许可证](./lib/three.LICENSE.txt)。报站录音已获授权用于本项目。报站录音、第三方标识及来自第三方的字幕内容归各自权利人所有，不在本项目 MIT 授权范围内。
+原创代码采用 [MIT 许可证](./LICENSE)。Three.js r170 遵循其[原始许可证](./lib/three.LICENSE.txt)。
+
+# 请注意：报站录音、第三方标识及来自第三方的字幕内容归各自权利人所有，不在本项目 MIT 授权范围内。
